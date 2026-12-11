@@ -1,0 +1,16 @@
+# Entorno virtual y caché
+venv/
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Credenciales (nunca se suben)
+.env
+
+# Temporales generados durante las pruebas
+*.tmp
+*.log
+*_corregido.sql
+salida/
+.DS_Store
